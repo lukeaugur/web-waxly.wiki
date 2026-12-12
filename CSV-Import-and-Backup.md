@@ -7,17 +7,14 @@
 - **CSV Export:** Export filtered views from `/collection` with selectable columns.
 
 ## 2. Card Statuses & Want List
-| Status | Label | Included in Portfolio Totals / Set Completion? | Eligible for Price Sync? |
+| Status | Label | Included in Portfolio Totals? | Eligible for Price Sync? |
 |---|---|---|---|
 | `vaulted` | Vaulted | Yes | Yes |
 | `for_trade` | For Trade | Yes | Yes |
-| `in_deck` | In Deck | Yes | Yes |
 | `listed` | Listed | Yes | Yes |
-| `sold` | Sold / Archived | No (tracked in Sales Ledger) | No |
+| `sold` | Sold | No (tracked in Transactions) | No |
 | `wanted` | Want List | No | Yes |
 
-On `/binders`, tracked **Master Sets** let you click **Vault**, **Want**, or **Comps** directly on any missing card.
-
-## 3. Full-Vault Backup & Restore (`/settings`)
-- **Export Backup (`.json`):** Downloads your entire vault (`collections`, `cards`, `price_snapshots`, `sales`, and non-secret `app_settings` like tracked master sets and CSV presets). API keys and derived CLIP embeddings are intentionally excluded.
+## 3. Full-Vault Backup & Restore (`/data`)
+- **Export Backup (`.json`):** Downloads your entire vault (`collections`, `cards`, `price_snapshots`, `sales`, and non-secret `app_settings` like CSV mapping presets). API keys and derived CLIP embeddings are intentionally excluded.
 - **Restore Backup:** Supports **Merge** (upsert by ID without wiping existing cards) or **Replace** (transactional full restore).
